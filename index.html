@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ece5d2">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Iron Ranks">
+<title>Iron Ranks — Strength Tracker</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <header class="dossier-header">
+    <div class="header-top">
+      <div class="brand">
+        <span class="brand-mark">IR</span>
+        <div class="brand-text">
+          <h1>Iron Ranks</h1>
+          <p>Personal Strength Tracker</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="btn-backup" class="btn-ghost" type="button" title="Backup / restore your data">Backup</button>
+        <input type="file" id="file-import" accept="application/json" hidden>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Main navigation">
+      <button class="tab active" data-screen="today" type="button">Today</button>
+      <button class="tab" data-screen="plan" type="button">Plan</button>
+      <button class="tab" data-screen="log" type="button">Log</button>
+      <button class="tab" data-screen="ranks" type="button">Ranks</button>
+      <button class="tab" data-screen="achievements" type="button">Achievements</button>
+      <button class="tab" data-screen="settings" type="button">Settings</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="screen-today" class="screen active"></section>
+    <section id="screen-plan" class="screen"></section>
+    <section id="screen-log" class="screen"></section>
+    <section id="screen-ranks" class="screen"></section>
+    <section id="screen-achievements" class="screen"></section>
+    <section id="screen-settings" class="screen"></section>
+  </main>
+
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal-panel" id="modal-panel"></div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
